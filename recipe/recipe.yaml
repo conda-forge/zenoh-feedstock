@@ -18,7 +18,7 @@ source:
           - fix-default-config-windows.patch
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   # This is just a meta packages used to capture the exact version of zenoh (to which a unique Cargo.lock
